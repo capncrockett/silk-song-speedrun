@@ -44,9 +44,9 @@ The map contains pins without a drawn route or Garmond checkpoint numbers. Keep 
 
 ## Supplied Grand Gate and Songclave route
 
-Joseph added the [Grand Gate to Grand Bellway and Songclave map](../assets/maps/Grand%20Gate%20to%20Grand%20Bellway%20and%20Songclave.png) on November 11, 2026. It was renamed from Screenshot 2026-11-11 at 12.35.53 AM.png without altering the original 2394 × 1234 PNG bytes. Base map: MapGenie; game: Team Cherry.
+Joseph added the [Grand Gate to Grand Bellway and Songclave map](../assets/maps/Grand%20Gate%20to%20Grand%20Bellway%20and%20Songclave.png) on November 11, 2026. The 2394 × 1234 PNG is named for the route. Joseph added the green Southwest Bench arrow on December 22, 2026. Base map: MapGenie; game: Team Cherry.
 
-The red line follows the approach from Grand Gate through Choral Chambers to Grand Bellway, then up toward Songclave. Step 13 shows it as an inset for the Southwest Bench timing point. The bench is the blue pin in the short room to the right of the first tall shaft. Step 14 uses the map for the full approach. [Southwest Bench pin](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478417)
+The red line follows the approach from Grand Gate through Choral Chambers to Grand Bellway, then up toward Songclave. Step 13 shows it as an inset for the Southwest Bench timing point. Follow the green arrow to the blue bench pin in the short room to the right of the first tall shaft. Step 14 uses the map for the full approach. [Southwest Bench pin](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478417)
 
 ## Supplied Songclave, Cogwork and Vaults loop
 
