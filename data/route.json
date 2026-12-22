@@ -976,15 +976,24 @@
         {
           "id": "act-2",
           "guideTitle": "Choral Chambers bench & Grand Gate spool",
+          "mapNote": "The cyan route continues beyond this crop at the Grand Gate shortcut. The wider map under the first direction shows the Southwest Bench in the short room to the right of the entrance shaft.",
+          "guideImages": [{ "instruction": 1, "id": "grand-gate-songclave" }],
           "guide": [
-            "After defeating Last Judge, take the Grand Gate’s upper-right breakable-wall shortcut to the Choral Chambers bench. Rest if needed.",
-            "Take yellow Detour 2 for the Grand Gate spool using the return shortcut. Climb the balancing platforms, hitting their undersides to tip them into position.",
+            "After Last Judge, climb the Grand Gate scales and break the upper-right wall into Choral Chambers. The Southwest Bench is in the short room to the right of the entrance shaft, above the Underworks. Rest if needed.",
+            "Return through the same shortcut to the Grand Gate scales. Follow yellow 2 and hit the undersides of the platforms to tip them as you climb.",
             "Collect the fragment to start pair C, then continue toward Grand Bellway."
           ],
           "title": "Last Judge / Choral Chambers bench",
-          "tip": "Play Needolin at the Grand Gate after all five bells, beat Last Judge, and reach the Choral Chambers bench. Rest if needed. From the Choral Chambers return shortcut, climb the Grand Gate balancing platforms for the Grand Gate spool before continuing toward Grand Bellway. Hit the scales from underneath to tip them; no extra arena or double-jump is required.",
+          "tip": "Play Needolin at the Grand Gate after all five bells, beat Last Judge, and reach the Southwest Bench in Choral Chambers. Rest if needed. From the Choral Chambers return shortcut, climb the Grand Gate balancing platforms for the Grand Gate spool before continuing toward Grand Bellway. Hit the scales from underneath to tip them; no extra arena or double-jump is required.",
           "links": [
             { "title": "Grand Gate spool", "pin": 478586 }
+          ],
+          "guideLinks": [
+            {
+              "instruction": 1,
+              "title": "Southwest Bench on MapGenie",
+              "url": "https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478417"
+            }
           ],
           "guidePickups": [
             { "instruction": 3, "id": "spool-grand-gate", "text": "fragment" }
@@ -993,7 +1002,7 @@
             {
               "instruction": 1,
               "checkpoint": "act-2",
-              "when": "At the Choral Chambers bench after Last Judge, before the Grand Gate spool trip."
+              "when": "On reaching the Southwest Bench in Choral Chambers after Last Judge, before returning for the Grand Gate spool."
             }
           ]
         }
