@@ -491,6 +491,26 @@
       "note": "Red loops from Shellwood Bellway down and back up to Bell #5. Green climbs through Blasted Steps. Cyan continues toward Last Judge and the Grand Gate shortcut. Yellow 1 marks the Memory Locket and yellow 2 the Grand Gate spool.",
       "keyLabel": "Joseph’s map · route key",
       "keyIntro": "Red, green and cyan trace the selected route in that order. Joseph’s yellow branches are 1 Memory Locket and 2 Grand Gate Spool Fragment. These labels are separate from the original guide’s detours."
+    },
+    {
+      "id": "shellwood-bell-loop",
+      "title": "Bell #5 loop",
+      "section": "Shellwood, Blasted Steps, Last Judge",
+      "file": "assets/maps/Shellwood Bell 5 loop.png",
+      "src": "/maps/shellwood-bell-loop.png",
+      "mime": "image/png",
+      "width": 1526,
+      "height": 786,
+      "sourceUrl": "https://mapgenie.io/hollow-knight-silksong/maps/pharloom",
+      "creator": "User-supplied annotated MapGenie screenshot",
+      "sha256": "c161ffdcaeb5ddf0b20e20278dcbc0063692cc23552856944f81bbdb39ddcd65",
+      "recovered": "2026-12-22",
+      "bytes": 353094,
+      "kind": "screenshot",
+      "timedRoute": true,
+      "custom": true,
+      "note": "Close-up of the Shellwood Bellway loop, including the lower passage below the wider map.",
+      "alt": "Green route drops down the east shaft from Shellwood Bellway, crosses the lower passage, and climbs back up to the Bellshrine bench."
     }
   ],
   "missing": [

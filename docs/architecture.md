@@ -10,7 +10,7 @@ Read [HANDOFF.md](../HANDOFF.md) for route decisions and current run context.
 |---|---|
 | Walkthrough copy, map selection, pickups, purchases, untimed cursed preparation | [data/route.json](../data/route.json) |
 | Startup, run selection, reading position, cross-feature refreshes | [public/app.mjs](../public/app.mjs) |
-| Guide headings, instructions, inline pickup placement and sections | [guide.mjs](../public/ui/guide.mjs) |
+| Guide headings, instructions, inline pickup and map placement, and sections | [guide.mjs](../public/ui/guide.mjs) |
 | Cursed ending file selection, checklist and attempt notes | [cursed.mjs](../public/ui/cursed.mjs) |
 | Map gallery, keys, tabs, enlarged viewer and zoom | [maps.mjs](../public/ui/maps.mjs) |
 | Pickup saving, drawer, counts, category completion, inline synchronization | [pickups.mjs](../public/ui/pickups.mjs) |
@@ -70,6 +70,10 @@ list. The renderer resolves the canonical text and synchronizes every checkbox
 with that ID. Counts use distinct item IDs within each stage and across shards.
 Task `links` appear below that task’s directions and are inherited by nearby
 references, so each occurrence offers the same location or walkthrough links.
+
+Instruction map insets use `guideImages` entries with a one-based instruction
+number and catalog ID. The guide places them beside the matching directions,
+and `maps.mjs` opens them in the shared map viewer.
 
 ## Saving
 

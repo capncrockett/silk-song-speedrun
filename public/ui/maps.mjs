@@ -102,6 +102,34 @@ export function renderStepMaps(stop, section) {
   renderGuideMap();
 }
 
+function openMapViewer(image) {
+  byId("map-viewer-title").textContent = image.title;
+  byId("map-viewer-image").src = image.src;
+  byId("map-viewer-image").alt = image.alt ?? image.title;
+  byId("map-viewport").dataset.zoom = "fit";
+  byId("map-zoom").textContent = "Actual size";
+  byId("map-zoom").setAttribute("aria-pressed", "false");
+  byId("map-viewer").showModal();
+  byId("map-viewport").scrollTo(0, 0);
+}
+
+export function createMapInset(id) {
+  const image = state.maps.images.find((item) => item.id === id);
+  if (!image) return null;
+  const button = node("button", "map-open guide-map-inset");
+  button.type = "button";
+  button.setAttribute("aria-haspopup", "dialog");
+  const thumbnail = node("img");
+  thumbnail.src = image.src;
+  thumbnail.width = image.width;
+  thumbnail.height = image.height;
+  thumbnail.alt = "";
+  thumbnail.loading = "lazy";
+  button.append(thumbnail, node("span", "guide-map-inset-label", `Enlarge ${image.title}`));
+  button.addEventListener("click", () => openMapViewer(image));
+  return button;
+}
+
 export function bindMapEvents() {
   byId("guide-map-tabs").addEventListener("keydown", (event) => {
     const tabs = [...byId("guide-map-tabs").children];
@@ -115,15 +143,7 @@ export function bindMapEvents() {
   });
   byId("open-current-map").addEventListener("click", () => {
     const image = state.maps.images.find((image) => image.id === state.activeMap);
-    if (!image) return;
-    byId("map-viewer-title").textContent = image.title;
-    byId("map-viewer-image").src = image.src;
-    byId("map-viewer-image").alt = image.title;
-    byId("map-viewport").dataset.zoom = "fit";
-    byId("map-zoom").textContent = "Actual size";
-    byId("map-zoom").setAttribute("aria-pressed", "false");
-    byId("map-viewer").showModal();
-    byId("map-viewport").scrollTo(0, 0);
+    if (image) openMapViewer(image);
   });
   byId("map-zoom").addEventListener("click", () => {
     const actual = byId("map-viewport").dataset.zoom !== "actual";

@@ -74,6 +74,8 @@ Joseph supplied the [annotated Shellwood / Blasted Steps / Last Judge map](../as
 
 This is the current reference for reading steps 11–13 under **Shellwood, Blasted Steps, Last Judge**. The two red strokes mark the start and finish of the Shellwood Bellway loop to Bell #5. The lower passage falls below the crop. Green climbs from Shellwood into Blasted Steps; cyan continues through Last Judge and the Grand Gate shortcut. Yellow 1 is the Memory Locket, yellow 2 the Grand Gate spool. The original guide’s unselected Mist/Dice/Underworks detour numbers do not label this supplied image. The earlier unmarked screenshot remains archived, and the unavailable original map’s catalog entry points to this replacement.
 
+The [Bell #5 close-up](../assets/maps/Shellwood%20Bell%205%20loop.png) is Joseph’s December 22 annotated MapGenie screenshot. Its green trace shows the full loop below the wide crop. The guide places it beside the first direction on step 11 and opens it in the map viewer.
+
 ## Missing guide maps
 
 The current guide HTML has empty image URLs for these four maps:
@@ -87,4 +89,4 @@ The separate Vaults shard/Pale Oil map has been recovered. The guide does not ma
 
 ## Adding a local screenshot
 
-Save the original image in `assets/maps/`. Add an entry to `assets/maps/catalog.json` with a unique `id`, a `/maps/` URL in `src`, repository-relative `file` under `assets/maps/`, `mime`, `width`, `height`, `bytes`, `sha256`, `kind` (`map` or `screenshot`), `timedRoute`, `title`, `note`, `sourceUrl`, and recovery date. For your own image, leave `sourceUrl` empty and set `creator`. Use a checkpoint’s `maps` array in [data/route.json](../data/route.json) to link it there; otherwise the section’s `maps` array applies. For an annotated supplied map, `keyIntro` explains its lines and numbers, and optional `keyLabel` identifies the map-key author; other maps retain the Garmond guide label. Restart the local server after adding a new file. Run `npm run check` before committing.
+Save the original image in `assets/maps/`. Add an entry to `assets/maps/catalog.json` with a unique `id`, a `/maps/` URL in `src`, repository-relative `file` under `assets/maps/`, `mime`, `width`, `height`, `bytes`, `sha256`, `kind` (`map` or `screenshot`), `timedRoute`, `title`, `note`, `sourceUrl`, and recovery date. For your own image, leave `sourceUrl` empty and set `creator`. Use a checkpoint’s `maps` array in [data/route.json](../data/route.json) to link it there; otherwise the section’s `maps` array applies. Use `guideImages` with a one-based `instruction` and catalog `id` to place a thumbnail beside a direction. For an annotated supplied map, `keyIntro` explains its lines and numbers, and optional `keyLabel` identifies the map-key author; other maps retain the Garmond guide label. Restart the local server after adding a new file. Run `npm run check` before committing.

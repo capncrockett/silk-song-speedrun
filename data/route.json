@@ -924,6 +924,7 @@
         {
           "id": "blasted-steps",
           "guideTitle": "Shellwood bell & Blasted Steps",
+          "guideImages": [{ "instruction": 1, "id": "shellwood-bell-loop" }],
           "guide": [
             "From Shellwood Bellway, head right and drop down the shaft. Cross the lower passage to the left and climb the shaft at its west end. Go right at the top and ring Shellwood’s bell (Bell #5) to raise the bench, then follow green toward Blasted Steps.",
             "Open Blasted Steps Bellway for 60 rosaries for the Dice trip at the end of step 15. Rest at its bench if needed.",

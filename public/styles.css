@@ -102,6 +102,8 @@ details[open] > summary::after { transform: rotate(180deg); }
 .guide-pickup.is-collected { color: var(--green); }
 .guide-reference { margin-top: .2rem; font-size: .8rem; line-height: 1.6; }
 .guide-reference a { display: inline-block; min-height: 32px; padding-block: .3rem; }
+.guide-map-inset { width: min(100%, 17rem); margin-top: .65rem; overflow: hidden; border: 1px solid var(--line); border-radius: 6px; background: #111314; }
+.guide-map-inset-label { display: block; padding: .4rem .65rem; color: var(--muted); font-size: .72rem; line-height: 1.5; text-align: left; }
 .guide-pickup-status:empty { display: none; }
 .inline-split { margin-top: .7rem; padding: .9rem 1rem; max-width: 34rem; border: 1px solid #b6c9a145; border-left: 3px solid var(--green); border-radius: 6px; background: #b6c9a108; }
 .inline-split .eyebrow { font-size: .6rem; color: var(--green); }

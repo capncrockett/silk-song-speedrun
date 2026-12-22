@@ -380,6 +380,14 @@ for (const section of route.sections) {
   }
 }
 
+for (const stop of stops) {
+  for (const image of stop.guideImages ?? []) {
+    assert.ok(Number.isInteger(image.instruction) && image.instruction >= 1 && image.instruction <= stop.guide.length,
+      "Inline maps need an existing guide instruction.");
+    assert.ok(mapIds.has(image.id), `Unknown inline guide image: ${image.id}`);
+  }
+}
+
 const guideSections = route.guideSections ?? [];
 assert.ok(guideSections.length > 0, "Retain the original guide sections and map keys.");
 assert.equal(new Set(guideSections.map(({ id }) => id)).size, guideSections.length, "Guide section IDs must be unique.");

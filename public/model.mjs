@@ -108,6 +108,7 @@ export function listGuideStops(route) {
       guide: members.flatMap((stop) => stop.guide),
       guidePickups: mergeGuideAnnotations(members, "guidePickups"),
       guideLinks: mergeGuideAnnotations(members, "guideLinks"),
+      guideImages: mergeGuideAnnotations(members, "guideImages"),
       guideSplits: mergeGuideAnnotations(members, "guideSplits"),
       maps: [...new Set(members.flatMap((stop) => stop.maps ??
         route.sections.find((section) => section.id === stop.sectionId).maps))],

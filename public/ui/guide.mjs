@@ -1,7 +1,7 @@
 import { pickupCategories } from "../model.mjs";
 import { byId, link, links, node, status } from "./dom.mjs";
 import { createDrawer } from "./drawers.mjs";
-import { renderStepMaps } from "./maps.mjs";
+import { createMapInset, renderStepMaps } from "./maps.mjs";
 import { savePickups } from "./pickups.mjs";
 import { createInlineSplits } from "./splits.mjs";
 import { guideStopById, selectedRun, splitLabel, state, stepTitle, stopById } from "./state.mjs";
@@ -11,7 +11,7 @@ export function createGuide({ onNavigate, onSplitSaved }) {
   const inlineSplits = createInlineSplits({ onSaved: onSplitSaved });
   let sectionDrawer;
 
-  function renderGuideInstructions(containerId, instructions, pickups = [], references = [], splitPoints = []) {
+  function renderGuideInstructions(containerId, instructions, { pickups = [], references = [], images = [], splitPoints = [] }) {
     const picked = new Set(selectedRun().prep);
     const metadata = new Map(pickupCategories(state.route, selectedRun().prep).flatMap((category) =>
       category.items.map((item) => [item.id, { ...item, categoryId: category.id }])
@@ -51,6 +51,10 @@ export function createGuide({ onNavigate, onSplitSaved }) {
         line.append(link(reference.title, reference.url, "subtle-link"));
         row.append(line);
       }
+      for (const image of images.filter((item) => item.instruction === index + 1)) {
+        const inset = createMapInset(image.id);
+        if (inset) row.append(inset);
+      }
       for (const point of splitPoints.filter((item) => item.instruction === index + 1)) {
         const control = inlineSplits.render(point);
         if (control) row.append(control);
@@ -75,14 +79,22 @@ export function createGuide({ onNavigate, onSplitSaved }) {
     byId("next-step").disabled = index < 0 || index === state.guideStops.length - 1;
     const nextStop = state.guideStops[index + 1];
     byId("guide-next-label").textContent = stop && nextStop ? `Up next · ${stepTitle(nextStop)}` : stop ? "The end of your route." : "This step belongs to an earlier route version.";
-    renderGuideInstructions("guide-directions", stop?.guide ?? ["This historical split is preserved in the run log."], stop?.guidePickups, stop?.guideLinks, stop?.guideSplits);
+    renderGuideInstructions("guide-directions", stop?.guide ?? ["This historical split is preserved in the run log."], {
+      pickups: stop?.guidePickups,
+      references: stop?.guideLinks,
+      images: stop?.guideImages,
+      splitPoints: stop?.guideSplits
+    });
     byId("entry-links").replaceChildren(...links(stop?.links));
     renderStepMaps(stop, section);
     const detour = stop?.optionalDetour;
     byId("optional-detour").hidden = !detour;
     byId("detour-title").textContent = detour?.title ?? "";
     byId("detour-detail").textContent = detour?.detail ?? "";
-    renderGuideInstructions("detour-steps", detour?.steps ?? [], detour?.guidePickups, detour?.guideLinks);
+    renderGuideInstructions("detour-steps", detour?.steps ?? [], {
+      pickups: detour?.guidePickups,
+      references: detour?.guideLinks
+    });
     byId("detour-links").replaceChildren(...links(detour?.links));
   }
 
