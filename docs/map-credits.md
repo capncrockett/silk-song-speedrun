@@ -50,9 +50,9 @@ The red line follows the approach from Grand Gate through Choral Chambers to Gra
 
 ## Supplied Songclave, Cogwork and Vaults loop
 
-Joseph supplied the [Songclave to Cogwork and Vaults return map](../assets/maps/Songclave%20to%20Cogwork%20and%20Vaults%20return.png) on November 19, 2026. The catalog records the original 2390 × 1102 PNG and its hash. Base map by MapGenie. Game by Team Cherry.
+Joseph supplied the [Songclave to Cogwork and Vaults return map](../assets/maps/Songclave%20to%20Cogwork%20and%20Vaults%20return.png) on November 19, 2026. Joseph clarified the yellow 4 loop with dashed arrows on December 22, 2026. The catalog records the revised 2390 × 1102 PNG and its hash. Base map by MapGenie. Game by Team Cherry.
 
-Step 15 uses this screenshot for the whole loop. Red runs west from Songclave to the Cogwork Dancers. Orange continues through lower Cogwork and Whispering Vaults and returns to Songclave. Yellow 1 marks the Songclave Ventrica and yellow 2 the lower Cogwork mask shard, covered under Tay Bravo’s checkpoints 3 and 5. Yellow 3 marks the silk spool branch and yellow 4 the Upper Cogwork shortcut.
+Step 15 uses this screenshot for the whole loop. Red runs west from Songclave to the Cogwork Dancers. Orange continues through lower Cogwork and Whispering Vaults and returns to Songclave. Yellow 1 marks the Songclave Ventrica and yellow 2 the lower Cogwork mask shard, covered under Tay Bravo’s checkpoints 3 and 5. Yellow 3 marks the silk spool branch. The dashed yellow 4 loop connects lower Core to the Dancers’ room via the Upper Cogwork shortcut.
 
 ## Supplied Bellhart and Deep Docks return route
 
