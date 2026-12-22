@@ -1,6 +1,15 @@
 # Working on Pharloom Runbook
 
-- Read [HANDOFF.md](./HANDOFF.md) for the user's route, Run #2 status, and open scout questions.
+## Launch for a player
+
+- Work from the repository root with Node.js 20 or newer and start the local server with `npm start`. The console prints the actual loopback URL. Setup has no dependency install or build step.
+- Verify the guide loads at that URL. Open it if you have a browser on the same machine, then share the actual URL and the `/cursed` link. If your session can't keep the server running or hosts it on another computer, point the player to the [local terminal steps](./README.md#start-from-a-terminal).
+- Run #2 is the bundled reference snapshot on a fresh checkout. Point players to **Run log → New run** for an empty record. Leave saved splits and checks intact during setup.
+- For help during play, use the relevant entry in [data/route.json](./data/route.json) for the selected directions, checklist, and pins. Match its map IDs in [assets/maps/catalog.json](./assets/maps/catalog.json). Use `cursedGuide` for Twisted Child.
+
+## Maintain the repository
+
+- Read [HANDOFF.md](./HANDOFF.md) for current route decisions, completed runs, and unresolved scout or screenshot questions. The README is the public setup guide.
 - Keep the app local and dependency-free. Maintain one timed route and keep research alternatives in the handoff.
 - Edit `data/route.json` for route copy and map pins. Keep checkpoint and preparation IDs stable so recorded runs still match.
 - Treat `.runbook/runs.json` as the active save after it exists. Use `data/seed-runs.json` for the starting import. Preserve reported times and separate scout from timed results.

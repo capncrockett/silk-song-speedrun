@@ -96,7 +96,7 @@
             <div class="run-tools-content">
               <div class="session-bar" id="session-bar">
                 <div class="session-picker"><label for="run-select">Session</label><select id="run-select" aria-label="Active session"></select><span class="session-badge" id="session-badge">In progress</span></div>
-                <button class="button secondary" type="button" id="new-run" data-write>＋ Prepare final run</button>
+                <button class="button secondary" type="button" id="new-run" data-write>＋ New run</button>
               </div>
               <section class="metrics" aria-label="Recorded run summary">
                 <div class="metric"><span class="eyebrow">Latest split</span><span class="metric-value" id="latest-value">—</span><span class="metric-description" id="latest-label"></span></div>
@@ -173,7 +173,7 @@
     <div class="map-viewport" id="map-viewport" tabindex="0" aria-label="Scrollable map"><img id="map-viewer-image" alt=""></div>
   </dialog>
   <dialog id="new-run-dialog" aria-labelledby="new-run-title">
-    <form id="new-run-form"><p class="eyebrow">One more run</p><h2 id="new-run-title">Prepare the final run.</h2><p class="subtitle">A blank timed run, with Run #2 kept for reference.</p><label for="new-run-name">Name</label><input id="new-run-name" maxlength="60" autocomplete="off" required autofocus><p class="form-status" id="new-run-status" role="status"></p><div class="form-actions"><button class="button secondary" id="cancel-run" type="button">Cancel</button><button class="button primary" type="submit" data-write>Prepare run →</button></div></form>
+    <form id="new-run-form"><h2 id="new-run-title">New timed run</h2><label for="new-run-name">Name</label><input id="new-run-name" maxlength="60" autocomplete="off" required autofocus><p class="form-status" id="new-run-status" role="status"></p><div class="form-actions"><button class="button secondary" id="cancel-run" type="button">Cancel</button><button class="button primary" type="submit" data-write>Create run</button></div></form>
   </dialog>
 </body>
 </html>

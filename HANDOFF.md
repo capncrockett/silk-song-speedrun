@@ -1,6 +1,6 @@
 # Pharloom Runbook — current handoff
 
-Updated November 26, 2026. The local app is implemented. Joseph finished **Run #4 at 3:27:17** and has completed **Twisted Child on Run #3**. This file holds current route decisions, research alternatives, and open scout questions; [README.md](./README.md) covers use and maintenance. The [source archive](./docs/history.md) preserves older notes without serving as a second live handoff.
+Updated December 22, 2026. The local app is implemented. Joseph finished **Run #4 at 3:27:17** and has completed **Twisted Child on Run #3**. This file holds current route decisions, research alternatives, and open scout questions; [README.md](./README.md) covers use and maintenance. The [source archive](./docs/history.md) preserves older notes without serving as a second live handoff.
 
 ## Working contract
 
@@ -13,6 +13,11 @@ Updated November 26, 2026. The local app is implemented. Joseph finished **Run #
 - Never show bare MapGenie location IDs in live guide copy, tips, timing cues, map keys or checklist text. Use descriptive landmark names; provide actual MapGenie pin links where useful, including contextual `guideLinks` beside directions. Keep numeric `pin` metadata and existing checkpoint/pickup IDs stable. The source map’s checkpoint and detour numbers remain useful navigation labels.
 - Write the timed walkthrough and purchases for collecting every planned pickup in order. Keep old recovery options for missed items in research. Conditional shop entry fees, retries and actual supply needs still apply. The selected Mask trip follows Conductor’s Melody and returns to High Halls bench.
 - Discuss unresolved route choices **one question or pickup at a time**. Keep alternatives here; update the route only when a choice changes. Run `npm run check` after changes and commit coherent work.
+
+## Map screenshots to review
+
+- **Step 13 · Choral Chambers bench.** The cyan trace reaches the upper-right edge after Last Judge, and the screenshot leaves the Choral Chambers timing bench unmarked. The visible bench beside the fight is easy to mistake for the split location. Check where to mark the split and the return to yellow 2, the Grand Gate spool. [Last Judge route screenshot](./assets/maps/Shellwood%20Blasted%20Steps%20and%20Last%20Judge%20route.png) · [GitHub issue #1](https://github.com/capncrockett/silk-song-speedrun/issues/1)
+- **Step 15 · Songclave return loop.** The screenshot shows four numbered yellow branches. The on-page key explains 3 (spool) and 4 (Upper Cogwork shortcut). Confirm the intended labels for 1 by Songclave's Ventrica pin and 2 on the west side of lower Cogwork so the key can account for both. [Songclave loop screenshot](./assets/maps/Songclave%20to%20Cogwork%20and%20Vaults%20return.png) · [GitHub issue #2](https://github.com/capncrockett/silk-song-speedrun/issues/2)
 
 ## Cursed ending checklist
 

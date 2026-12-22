@@ -154,7 +154,7 @@ export function createRunLog({ onSelectRun, onNavigate, onSplitSaved }) {
     byId("run-notes").value = run.notes;
     byId("run-notes-title").textContent = run.mode === "scout" ? "Scout observations" : "Run notes";
     byId("run-notes-panel").open = run.mode === "scout";
-    byId("run-notes").placeholder = run.mode === "scout" ? "Record attempts, runbacks, loadout, and what to try next." : "Anything to remember for the final run.";
+    byId("run-notes").placeholder = run.mode === "scout" ? "Record attempts, runbacks, loadout, and what to try next." : "Anything to remember for this run.";
     byId("notes-label").textContent = run.name;
     renderRunPicker();
     renderMetrics();
