@@ -190,12 +190,12 @@
         "6 · Vaults arena"
       ],
       "detours": [
-        "1 · Songclave Ventrica — open for 80 rosaries before the Dancers.",
+        "1 · Songclave Ventrica — open for 80 rosaries after taking the White Key.",
         "2 · Lower Cogwork Core mask shard — clear the arena left of the main shaft.",
         "3 · Lower Cogwork Core spool — sixth fragment; quit-return to the bench below the Dancers.",
         "4 · Upper Cogwork shortcut — open it for the later return."
       ],
-      "note": "Start at Songclave on the right and open the Ventrica at yellow 1. Follow red west to the Dancers and rest at the bench below them. Follow orange down to the mask shard branch at yellow 2, then take yellow 3 to complete the third spool pair and quit-return to that bench. Open the Upper Cogwork shortcut at yellow 4 afterward, then continue through the spinning-wheel room to the Whispering Vaults arena and Songclave ceiling shortcut.",
+      "note": "In Songclave, ring the First Shrine bell, grab the White Key, then open the Ventrica at yellow 1. Follow red west to the Dancers and rest at the bench below them. Follow orange down to the mask shard branch at yellow 2, then take yellow 3 to complete the third spool pair and quit-return to that bench. Open the Upper Cogwork shortcut at yellow 4 afterward, then continue through the spinning-wheel room to the Whispering Vaults arena and Songclave ceiling shortcut.",
       "guideNumber": 9,
       "detoursTitle": "Yellow map marks"
     },
@@ -1061,15 +1061,15 @@
           "recordSplit": false,
           "guide": [
             "Ring the First Shrine bell in Songclave.",
-            "Take yellow 1 to open the Songclave Ventrica for 80 rosaries. If short, the nearby Grand Reeds on the Dancers approach drop 32 rosaries each.",
-            "On the first visit, take the White Key from the corpse at the far right of the First Shrine, before it moves into Jubilana’s stock. Keep it for Whiteward."
+            "Make sure to grab the White Key from the corpse at the far right of the First Shrine on this visit, before it moves into Jubilana’s stock. You’ll need it for Whiteward.",
+            "Take yellow 1 to open the Songclave Ventrica for 80 rosaries. If short, the nearby Grand Reeds on the Dancers approach drop 32 rosaries each."
           ],
           "title": "Songclave bell",
-          "tip": "Ring the First Shrine bell, open the Songclave Ventrica, and take the White Key for Whiteward.",
+          "tip": "Ring the First Shrine bell, grab the White Key for Whiteward, then open the Songclave Ventrica before heading to the Dancers.",
           "links": [{ "title": "White Key", "pin": 478599 }],
           "purchases": [{ "id": "ventrica-songclave", "item": "Songclave Ventrica", "rosaries": 80 }],
           "guidePickups": [
-            { "instruction": 3, "id": "key-white", "text": "White Key" }
+            { "instruction": 2, "id": "key-white", "text": "White Key" }
           ]
         },
         {
