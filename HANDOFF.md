@@ -20,7 +20,9 @@ Joseph’s December 22 close-up confirmed the red loop on step 11. From Shellwoo
 
 Step 13 records arrival at the Southwest Bench above the Underworks. The cyan line continues off the Last Judge map at the Grand Gate shortcut. The first direction includes the wider approach map with Joseph’s green arrow pointing to the Southwest Bench. The matching pin identifies the short room immediately right of the entrance shaft. Return through the same shortcut for yellow 2, the Grand Gate spool. [Southwest Bench pin](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=478417) · [Choral Chambers save points](https://hollowknight.wiki/w/Save_Data_%28Silksong%29/Save_Points#Choral_Chambers) · [GitHub issue #1](https://github.com/capncrockett/silk-song-speedrun/issues/1)
 
-- **Step 15 · Songclave return loop.** The screenshot shows four numbered yellow branches. The on-page key explains 3 (spool) and 4 (Upper Cogwork shortcut). Confirm the intended labels for 1 by Songclave's Ventrica pin and 2 on the west side of lower Cogwork so the key can account for both. [Songclave loop screenshot](./assets/maps/Songclave%20to%20Cogwork%20and%20Vaults%20return.png) · [GitHub issue #2](https://github.com/capncrockett/silk-song-speedrun/issues/2)
+Step 15 now explains yellow 1 (open the Songclave Ventrica) and yellow 2 (lower Cogwork mask shard). Both follow the original guide’s Ventrica → Dancers → mask shard sequence. Tay Bravo lists the White Key before ringing the First Shrine bell. Our written route lists it after the Ventrica on the same visit. Our quit-return comes after yellow 3, the spool. [Original Garmond Route](https://steamcommunity.com/sharedfiles/filedetails/?id=3577460696)
+
+- **Step 15 · Remaining map review.** Confirm the unnumbered yellow arc above the Dancers and which room on the orange trace to call out as the Vaults arena. [Songclave loop screenshot](./assets/maps/Songclave%20to%20Cogwork%20and%20Vaults%20return.png) · [GitHub issue #2](https://github.com/capncrockett/silk-song-speedrun/issues/2)
 
 ## Cursed ending checklist
 
