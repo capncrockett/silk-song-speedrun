@@ -72,7 +72,7 @@ Use it on reading step 10, the combined post-Widow Greymoor return. Its section 
 
 Joseph supplied the [annotated Shellwood / Blasted Steps / Last Judge map](../assets/maps/Shellwood%20Blasted%20Steps%20and%20Last%20Judge%20route.png) on November 14, 2026, from Screenshot 2026-11-14 at 10.49.29 PM.png. Preserve the original PNG bytes; the catalog records dimensions, size and hash. Base map: MapGenie; game: Team Cherry.
 
-This is the current reference for reading steps 11–13 under **Shellwood, Blasted Steps, Last Judge**. Green climbs from Shellwood into Blasted Steps; cyan continues through Last Judge and the Grand Gate shortcut. Yellow 1 is the Memory Locket, yellow 2 the Grand Gate spool. The original guide’s unselected Mist/Dice/Underworks detour numbers do not label this supplied image. The earlier unmarked screenshot remains archived, and the unavailable original map’s catalog entry points to this replacement.
+This is the current reference for reading steps 11–13 under **Shellwood, Blasted Steps, Last Judge**. The two red strokes mark the start and finish of the Shellwood Bellway loop to Bell #5. The lower passage falls below the crop. Green climbs from Shellwood into Blasted Steps; cyan continues through Last Judge and the Grand Gate shortcut. Yellow 1 is the Memory Locket, yellow 2 the Grand Gate spool. The original guide’s unselected Mist/Dice/Underworks detour numbers do not label this supplied image. The earlier unmarked screenshot remains archived, and the unavailable original map’s catalog entry points to this replacement.
 
 ## Missing guide maps
 

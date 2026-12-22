@@ -16,6 +16,8 @@ Updated December 22, 2026. The local app is implemented. Joseph finished **Run #
 
 ## Map screenshots to review
 
+Joseph’s December 22 close-up confirmed the red loop on step 11. From Shellwood Bellway, head right and descend, cross left through the lower passage, then climb and head right to ring Bell #5 and raise its bench. The existing screenshot shows the ends of the loop. [Shellwood Bellshrine location](https://hollowknight.wiki/w/Shellwood) · [Bench unlock](https://hundopath.com/games/hollow-knight-silksong/guide/shellwood)
+
 - **Step 13 · Choral Chambers bench.** The cyan trace reaches the upper-right edge after Last Judge, and the screenshot leaves the Choral Chambers timing bench unmarked. The visible bench beside the fight is easy to mistake for the split location. Check where to mark the split and the return to yellow 2, the Grand Gate spool. [Last Judge route screenshot](./assets/maps/Shellwood%20Blasted%20Steps%20and%20Last%20Judge%20route.png) · [GitHub issue #1](https://github.com/capncrockett/silk-song-speedrun/issues/1)
 - **Step 15 · Songclave return loop.** The screenshot shows four numbered yellow branches. The on-page key explains 3 (spool) and 4 (Upper Cogwork shortcut). Confirm the intended labels for 1 by Songclave's Ventrica pin and 2 on the west side of lower Cogwork so the key can account for both. [Songclave loop screenshot](./assets/maps/Songclave%20to%20Cogwork%20and%20Vaults%20return.png) · [GitHub issue #2](https://github.com/capncrockett/silk-song-speedrun/issues/2)
 

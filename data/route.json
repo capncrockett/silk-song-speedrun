@@ -153,7 +153,7 @@
       ],
       "steps": ["blasted-steps", "last-judge-fight", "act-2"],
       "checkpoints": [
-        "Shellwood bell · Bell #5",
+        "Shellwood Bellshrine bench · Bell #5",
         "Blasted Steps bench and Bellway",
         "Last Judge and the Choral Chambers shortcut"
       ],
@@ -919,19 +919,19 @@
         "shellwood-blasted-steps-last-judge"
       ],
       "missingMaps": ["Last Judge and Choral Chambers"],
-      "mapNote": "Joseph’s annotated route: green climbs from Shellwood through Blasted Steps; cyan continues through Last Judge and the Grand Gate shortcut. Yellow 1 marks the locket and yellow 2 the Grand Gate spool. The original guide map remains unavailable.",
+      "mapNote": "The two red strokes are the ends of one loop from Shellwood Bellway to Bell #5. The lower passage is below the screenshot. The original guide map remains unavailable.",
       "stops": [
         {
           "id": "blasted-steps",
           "guideTitle": "Shellwood bell & Blasted Steps",
           "guide": [
-            "From the already-open Shellwood Bellway, go to Shellwood’s bell (Bell #5) and ring it, then continue to Blasted Steps.",
+            "From Shellwood Bellway, head right and drop down the shaft. Cross the lower passage to the left and climb the shaft at its west end. Go right at the top and ring Shellwood’s bell (Bell #5) to raise the bench, then follow green toward Blasted Steps.",
             "Open Blasted Steps Bellway for 60 rosaries for the Dice trip at the end of step 15. Rest at its bench if needed.",
             "Take yellow Detour 1 for the nearby Memory Locket, and collect the free Craftmetal before Last Judge.",
             "Before the fight, equip Magma Bell and check that you have six masks and Needle Upgrade #1."
           ],
           "title": "Blasted Steps bench",
-          "tip": "Arrive at the already-open Shellwood Bellway, ring Shellwood’s bell, then continue to Blasted Steps. Open Blasted Steps Bellway for 60 to make the later Dice pickup practical. Grab the nearby Memory Locket and free Craftmetal before Judge. Equip Magma Bell and check six masks plus Needle Upgrade #1.",
+          "tip": "Loop down, left, and back up from Shellwood Bellway to ring Shellwood’s bell, then continue to Blasted Steps. Open Blasted Steps Bellway for 60 to make the later Dice pickup practical. Grab the nearby Memory Locket and free Craftmetal before Judge. Equip Magma Bell and check six masks plus Needle Upgrade #1.",
           "links": [
             { "title": "Blasted Steps Bellway", "pin": 478308 },
             { "title": "Nearby locket", "pin": 478502 }

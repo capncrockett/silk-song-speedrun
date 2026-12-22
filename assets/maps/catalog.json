@@ -488,9 +488,9 @@
       "kind": "map",
       "timedRoute": true,
       "custom": true,
-      "note": "Green climbs from Shellwood through Blasted Steps; cyan continues toward Last Judge and the Grand Gate shortcut. Yellow 1 marks the Memory Locket and yellow 2 the Grand Gate spool.",
+      "note": "Red loops from Shellwood Bellway down and back up to Bell #5. Green climbs through Blasted Steps. Cyan continues toward Last Judge and the Grand Gate shortcut. Yellow 1 marks the Memory Locket and yellow 2 the Grand Gate spool.",
       "keyLabel": "Joseph’s map · route key",
-      "keyIntro": "The green and cyan lines trace the selected Last Judge route. Joseph’s yellow branches are 1 Memory Locket and 2 Grand Gate Spool Fragment. These labels are separate from the original guide’s detours."
+      "keyIntro": "Red, green and cyan trace the selected route in that order. Joseph’s yellow branches are 1 Memory Locket and 2 Grand Gate Spool Fragment. These labels are separate from the original guide’s detours."
     }
   ],
   "missing": [
