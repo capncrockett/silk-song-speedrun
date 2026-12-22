@@ -100,39 +100,50 @@ export function createGuide({ onNavigate, onSplitSaved }) {
 
   function renderSectionNavigation() {
     const container = byId("section-list");
-    const current = state.route.sections.find((section) => section.id === stopById(state.checkpoint)?.sectionId);
+    const sections = new Map(state.route.sections.map((section) => [section.id, section]));
+    const current = sections.get(stopById(state.checkpoint)?.sectionId);
     const groups = new Map();
-    for (const section of state.route.sections) {
+    for (const [index, stop] of state.guideStops.entries()) {
+      const section = sections.get(stop.sectionId);
       if (!groups.has(section.guideNumber)) groups.set(section.guideNumber, { title: section.title, steps: [] });
       const group = groups.get(section.guideNumber);
-      group.steps.push(...state.guideStops.filter((stop) => stop.sectionId === section.id).map((stop) => ({
+      group.steps.push({
         stop,
+        position: index + 1,
         visit: section.visit,
         title: section.title === group.title ? null : section.title
-      })));
+      });
     }
     const rows = [];
     for (const [number, group] of groups) {
       const item = node("li");
       item.dataset.sectionNumber = number;
       if (group.steps.length === 1) {
-        const anchor = node("a", "section-link", group.title);
+        const [{ stop, position }] = group.steps;
+        const anchor = node("a", "section-link");
+        anchor.append(node("span", "section-label", group.title), node("span", "section-number", `Step ${position}`));
         anchor.href = "#guide-step";
         if (current?.guideNumber === number) anchor.setAttribute("aria-current", "location");
         anchor.addEventListener("click", (event) => {
           event.preventDefault();
-          onNavigate(group.steps[0].stop.id, true);
+          onNavigate(stop.id, true);
         });
         item.append(anchor);
       } else {
         const details = node("details", "section-group");
         details.open = current?.guideNumber === number;
         const summary = node("summary", "section-link");
-        summary.append(node("span", "section-label", group.title));
+        const positions = group.steps.map((step) => step.position);
+        const first = positions[0];
+        const last = positions.at(-1);
+        const stepLabel = last - first + 1 === positions.length ? `${first}–${last}` : positions.join(", ");
+        summary.append(node("span", "section-label", group.title), node("span", "section-number", `Steps ${stepLabel}`));
         if (details.open) summary.setAttribute("aria-current", "location");
         const steps = node("ol", "section-steps");
-        for (const { stop, visit, title } of group.steps) {
-          const button = node("button", "section-step", title ?? (visit ? visit + " · " + stepTitle(stop) : stepTitle(stop)));
+        for (const { stop, position, visit, title } of group.steps) {
+          const button = node("button", "section-step");
+          const label = title ?? (visit ? visit + " · " + stepTitle(stop) : stepTitle(stop));
+          button.append(node("span", "section-number", `Step ${position}`), node("span", "section-label", label));
           button.type = "button";
           button.dataset.checkpoint = stop.id;
           if (stop.checkpointIds.includes(state.checkpoint)) button.setAttribute("aria-current", "step");

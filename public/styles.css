@@ -48,14 +48,15 @@ details[open] > summary::after { transform: rotate(180deg); }
 .subtle-link:disabled { text-decoration: none; }
 .collapsible > summary:hover { background: #ffffff04; }
 .section-list { margin: 0; padding: .35rem 0; list-style: none; }
-.section-link { display: block; padding: .65rem .95rem; border-left: 3px solid transparent; color: var(--muted); font-size: .75rem; line-height: 1.65; text-decoration: none; overflow-wrap: anywhere; }
+.section-link { display: flex; align-items: baseline; gap: .6rem; padding: .65rem .95rem; border-left: 3px solid transparent; color: var(--muted); font-size: .75rem; line-height: 1.65; text-decoration: none; overflow-wrap: anywhere; }
 .section-link:hover { color: var(--ink); background: #ffffff04; }
 .section-link[aria-current="location"] { border-left-color: var(--accent); background: #eca38c0c; color: var(--ink); }
 .section-link:focus-visible { outline-offset: -3px; }
-.section-group > summary { display: flex; align-items: center; gap: .6rem; list-style: none; }
-.section-label { flex: 1; min-width: 0; }
+.section-group > summary { list-style: none; }
+.section-label { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.section-number { flex-shrink: 0; color: var(--accent); font-size: .7rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .section-steps { display: grid; gap: .15rem; margin: 0; padding: .15rem .7rem .65rem 1.25rem; list-style: none; }
-.section-step { display: block; width: 100%; min-height: 40px; padding: .45rem .65rem; border: 1px solid transparent; border-radius: 4px; background: transparent; color: var(--muted); text-align: left; font-size: .7rem; line-height: 1.65; }
+.section-step { display: flex; align-items: baseline; gap: .55rem; width: 100%; min-height: 40px; padding: .45rem .65rem; border: 1px solid transparent; border-radius: 4px; background: transparent; color: var(--muted); text-align: left; font-size: .7rem; line-height: 1.65; }
 .section-step:hover { color: var(--ink); background: #ffffff04; }
 .section-step[aria-current="step"] { color: var(--ink); border-color: #eca38c38; background: #eca38c0c; }
 

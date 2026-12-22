@@ -35,7 +35,7 @@ If port 4173 is busy, try `RUNBOOK_PORT=4174 npm start` on macOS or Linux. In Po
 
 ## Use the runbook
 
-- **Walkthrough.** The guide opens at Silkspear and remembers your reading position in the browser. Use **Sections** to jump or **Previous** and **Next** to follow the route. Enlarge a map to see it at actual size. Follow the written directions for the selected route and use the pins for exact locations. Original maps can also show skipped branches.
+- **Walkthrough.** The guide opens at Silkspear and remembers your reading position in the browser. Use the step numbers in **Sections** to jump ahead, or **Previous** and **Next** to follow the route. Enlarge a map to see it at actual size. Follow the written directions for the selected route and use the pins for exact locations. Original maps can also show skipped branches.
 - **Start your own run.** Open **Run log → New run**, name it, and choose **Create run**. A fresh checkout opens with a reference snapshot of Run #2, which has 26 historical splits through Lace 2 at 4:57. Your new run starts with blank splits and pickup checks.
 - **Pickups and supplies.** Check items beside steps or in the **Pickups** drawer. Both update the same run. The **Purchase checklist** tracks required rosaries, with optional costs shown separately.
 - **Timing.** Enter the cumulative time from the game menu at each split cue, using hours and minutes (`4:57`) or hours, minutes, and seconds (`4:57:32`). The runbook tracks manual splits. Save Grand Mother Silk to finish. The target is strictly below five hours.
