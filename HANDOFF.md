@@ -22,7 +22,7 @@ Step 13 records arrival at the Southwest Bench above the Underworks. The cyan li
 
 Step 15 now explains yellow 1 (open the Songclave Ventrica) and yellow 2 (lower Cogwork mask shard). Both follow the original guide’s Ventrica → Dancers → mask shard sequence. The selected order is First Shrine bell → White Key → Songclave Ventrica → Cogwork Dancers. Remind the player to grab the White Key on the first visit so it is ready for Whiteward. Our quit-return comes after yellow 3, the spool. Joseph’s revised map uses dashed yellow arrows to show the full loop at 4 that opens the shortcut to Upper Cogwork. [Original Garmond Route](https://steamcommunity.com/sharedfiles/filedetails/?id=3577460696)
 
-- **Step 15 · Remaining map review.** Confirm which room on the orange trace to call out as the Vaults arena. [Songclave loop screenshot](./assets/maps/Songclave%20to%20Cogwork%20and%20Vaults%20return.png) · [GitHub issue #2](https://github.com/capncrockett/silk-song-speedrun/issues/2)
+On step 15, G&Z Checkpoint 6 is the Vaults entrance gauntlet at the left of the two red arena pins above The Stage, east of the wheel. The right pin marks a later fight in the same room after freeing the Vaultborn. The guide now links the entrance fight beside its direction. [Entrance arena pin](https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479503) · [Arena details](https://hollowknight.wiki/w/Whispering_Vaults#Area_Features) [Songclave loop screenshot](./assets/maps/Songclave%20to%20Cogwork%20and%20Vaults%20return.png) · [GitHub issue #2](https://github.com/capncrockett/silk-song-speedrun/issues/2)
 
 ## Cursed ending checklist
 

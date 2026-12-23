@@ -187,7 +187,7 @@
         "3 · Songclave and White Key",
         "4 · Cogwork Dancers",
         "5 · Lower Core mask shard",
-        "6 · Vaults arena"
+        "6 · Vaults entrance arena — left of the two red arena pins east of the wheel."
       ],
       "detours": [
         "1 · Songclave Ventrica — open for 80 rosaries after taking the White Key.",
@@ -195,7 +195,7 @@
         "3 · Lower Cogwork Core spool — sixth fragment; quit-return to the bench below the Dancers.",
         "4 · Upper Cogwork shortcut — the dashed yellow loop reconnects lower Core to the Dancers’ room."
       ],
-      "note": "In Songclave, ring the First Shrine bell, grab the White Key, then open the Ventrica at yellow 1. Follow red west to the Dancers and rest at the bench below them. Follow orange down to the mask shard branch at yellow 2, then take yellow 3 to complete the third spool pair and quit-return to that bench. Open the Upper Cogwork shortcut at the dashed yellow 4 loop, then continue through the spinning-wheel room to the Whispering Vaults arena and Songclave ceiling shortcut.",
+      "note": "In Songclave, ring the First Shrine bell, grab the White Key, then open the Ventrica at yellow 1. Follow red west to the Dancers and rest at the bench below them. Follow orange down to the mask shard branch at yellow 2, then take yellow 3 to complete the third spool pair and quit-return to that bench. Open the Upper Cogwork shortcut at the dashed yellow 4 loop, then follow orange east through the wheel to the Vaults entrance arena above The Stage. Continue right to the Songclave ceiling shortcut.",
       "guideNumber": 9,
       "detoursTitle": "Yellow map marks"
     },
@@ -1101,7 +1101,7 @@
             "After collecting it, Quit to Menu / Save and Quit, then Continue back at the bench below the Dancers.",
             "Follow orange down through lower Cogwork again. Open the middle shortcut, then follow the dashed yellow 4 loop through the final room’s top-right exit to unlock Upper Cogwork. Return to the bench below the Dancers.",
             "Follow orange through lower Cogwork and right through the spinning-wheel room toward Whispering Vaults.",
-            "Clear the Whispering Vaults arena (G&Z Checkpoint 6). Exit right, go up and over the large Scrollreader, and strike the ceiling passage to open the shortcut to Songclave. Rest at its bench if needed.",
+            "Clear the Whispering Vaults entrance arena at the left red arena pin above The Stage (G&Z Checkpoint 6). Exit right, go up and over the large Scrollreader, and strike the ceiling passage to open the shortcut to Songclave. Rest at its bench if needed.",
             "After the Songclave bench split, take the Ventrica to Grand Bellway and switch to the Bell Beast for Blasted Steps.",
             "Speak to Lumble for the free Magnetite Dice, available after defeating the Dancers.",
             "Take the Bell Beast back to Grand Bellway, then the Ventrica back to Songclave for step 16."
@@ -1112,6 +1112,13 @@
             { "title": "Lower Core mask shard", "pin": 478615 },
             { "title": "Lower Cogwork Core spool", "pin": 478618 },
             { "title": "Lumble's location", "pin": 478519 }
+          ],
+          "guideLinks": [
+            {
+              "instruction": 6,
+              "title": "Vaults entrance arena on MapGenie",
+              "url": "https://mapgenie.io/hollow-knight-silksong/maps/pharloom?locationIds=479503"
+            }
           ],
           "guidePickups": [
             { "instruction": 1, "id": "mask-lower-core", "text": "mask shard" },
