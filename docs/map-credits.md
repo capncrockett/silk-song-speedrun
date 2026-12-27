@@ -2,7 +2,7 @@
 
 Source: [Speedrunner Achievement Guide: The Garmond Route!](https://steamcommunity.com/sharedfiles/filedetails/?id=3577460696), by Tay Bravo. Annotated map bases are from [MapGenie’s Pharloom map](https://mapgenie.io/hollow-knight-silksong/maps/pharloom); game screenshots are Hollow Knight: Silksong by Team Cherry.
 
-The three previously saved maps are preserved. On 2026-11-09, 16 additional original images were recovered directly from the guide’s Steam image links. All files retain their original bytes. [catalog.json](../assets/maps/catalog.json) records source URLs, dimensions, byte counts, SHA-256 hashes, and route relevance.
+The three previously saved maps are preserved. On 2026-11-09, 16 additional original images were recovered directly from the guide’s Steam image links. The 19 originals from the Steam guide retain their original bytes. [catalog.json](../assets/maps/catalog.json) records source URLs, dimensions, byte counts, SHA-256 hashes, and route relevance.
 
 The app shows 12 original reference maps, 2 relevant original screenshots, and Joseph’s supplied Shellwood/Bellhart screenshot, plus his annotated Shellwood/Blasted Steps/Last Judge, Grand Gate/Songclave, Songclave/Cogwork/Vaults, Bellhart/Deep Docks and Greymoor return routes. Guide-only Mist and Sister Splinter skip alternatives are preserved in `assets/maps/` but excluded from the timed route and gallery. The timed route fights Sister Splinter. The original guide text is condensed into route directions and numbered map keys, with the decisions in `HANDOFF.md` applied. Original checkpoint and detour numbers stay intact; bell numbers follow our selected pickup order; planned, optional, skipped and resource-backup entries describe our path. The original 13 travel-section groups organize the runbook, with the requested **Return to Greymoor, Bell #4** and **Shellwood, Blasted Steps, Last Judge** headings. Four original maps remain unavailable. Each has a supplied replacement, with separate approach and loop maps for Songclave.
 
@@ -30,7 +30,7 @@ The app shows 12 original reference maps, 2 relevant original screenshots, and J
 
 ## Supplied Shellwood screenshot
 
-Joseph supplied the [Shellwood and Bellhart screenshot](../assets/maps/Shellwood%20and%20Bellhart%20base.png) on November 10, 2026 and chose to use it unmarked with the condensed Garmond directions. Its original bytes are preserved under the descriptive filename. Base map: MapGenie; game: Team Cherry.
+Joseph supplied the [Shellwood and Bellhart screenshot](../assets/maps/Shellwood%20and%20Bellhart%20base.png) on November 10, 2026 and chose to use it unmarked with the condensed Garmond directions. On December 26, 2026, the guide copy was updated in place to remove a white capture artifact in the upper-right corner. Base map: MapGenie; game: Team Cherry.
 
 The screenshot is the active reference for the Shellwood section. Its checkpoint numbers appear in the written key, not on the image. The chosen route fights Sister Splinter before Cling Grip.
 

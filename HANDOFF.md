@@ -1,6 +1,6 @@
 # Pharloom Runbook — current handoff
 
-Updated December 22, 2026. The local app is implemented. Joseph finished **Run #4 at 3:27:17** and has completed **Twisted Child on Run #3**. This file holds current route decisions, research alternatives, and open scout questions; [README.md](./README.md) covers use and maintenance. The [source archive](./docs/history.md) preserves older notes without serving as a second live handoff.
+Updated December 26, 2026. The local app is implemented. Joseph finished **Run #4 at 3:27:17** and has completed **Twisted Child on Run #3**. This file holds current route decisions, research alternatives, and open scout questions; [README.md](./README.md) covers use and maintenance. The [source archive](./docs/history.md) preserves older notes without serving as a second live handoff.
 
 ## Working contract
 
@@ -417,7 +417,7 @@ Remove the old cross-chapter map tabs and source-key associations from these ste
 
 ### Shellwood map · supplied screenshot selected November 10
 
-Joseph chose to use his [unmarked Shellwood/Bellhart screenshot](./assets/maps/Shellwood%20and%20Bellhart%20base.png) with the condensed Garmond directions. Use this screenshot as the only map for the Shellwood/Cling Grip, Widow shortcut, and Widow checkpoints. Its original bytes remain intact.
+Joseph chose to use his [unmarked Shellwood/Bellhart screenshot](./assets/maps/Shellwood%20and%20Bellhart%20base.png) with the condensed Garmond directions. Use this screenshot as the only map for the Shellwood/Cling Grip, Widow shortcut, and Widow checkpoints. On December 26, the guide asset was updated in place to remove a white capture artifact in the upper-right corner.
 
 Keep the normal **Sister Splinter fight** before Cling Grip. The current written directions are the chosen condensed route; retain them. Explain that the screenshot has no route line or checkpoint numbers drawn on it. The original Steam section map remains missing, with this supplied screenshot recorded as its replacement.
 
