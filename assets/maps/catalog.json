@@ -347,28 +347,6 @@
       "keyIntro": "This screenshot is unmarked: the checkpoint and branch numbers below are a text key, not labels drawn on the image. Follow the numbered directions for the selected Sister Splinter route."
     },
     {
-      "id": "shellwood-widow-route",
-      "title": "Shellwood and Widow · custom route draft",
-      "section": "Shellwood, 6th Mask, Cling Grip, & Widow",
-      "file": "assets/maps/Shellwood and Widow route draft.png",
-      "src": "/maps/shellwood-widow-route.png",
-      "mime": "image/png",
-      "width": 2048,
-      "height": 768,
-      "sourceUrl": "https://mapgenie.io/hollow-knight-silksong/maps/pharloom",
-      "creator": "Codex annotation using built-in image_gen",
-      "sha256": "afd96440e904a9eb90de86c4197b94e3a3abe298213301ed1a349b878730b788",
-      "recovered": "2026-11-10",
-      "bytes": 1619240,
-      "kind": "map",
-      "timedRoute": false,
-      "custom": true,
-      "note": "Archived annotation experiment. Joseph chose the unmarked supplied screenshot and condensed written directions.",
-      "sourceFile": "assets/maps/Shellwood and Bellhart base.png",
-      "draft": true,
-      "keyIntro": "Custom route draft. Cyan goes to the sixth-mask shard; orange takes the Sister Splinter fight and Cling Grip; magenta continues through Widow to Bellhart. Yellow dashed lines open shortcuts. Numbers label our selected checkpoints; this is a room-level trace for review."
-    },
-    {
       "id": "shellwood-judge-grand-gate",
       "title": "Shellwood → Last Judge → Grand Gate · supplied screenshot",
       "section": "Split Routes: Last Judge or the Mist",

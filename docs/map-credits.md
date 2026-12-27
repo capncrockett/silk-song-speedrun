@@ -34,8 +34,6 @@ Joseph supplied the [Shellwood and Bellhart screenshot](../assets/maps/Shellwood
 
 The screenshot is the active reference for the Shellwood section. Its checkpoint numbers appear in the written key, not on the image. The chosen route fights Sister Splinter before Cling Grip.
 
-The [annotated experiment](../assets/maps/Shellwood%20and%20Widow%20route%20draft.png) and [drawing prompts](./shellwood-map-prompts.md) remain archived. Both it and the original Cling Grip skip screenshot are excluded from the timed guide and gallery.
-
 ## Supplied Last Judge and Grand Gate screenshot
 
 Joseph supplied the [Shellwood to Last Judge and Grand Gate screenshot](../assets/maps/Shellwood%20to%20Last%20Judge%20and%20Grand%20Gate.png) on November 11, 2026. It first replaced the overview fallback for the Last Judge section. It is now archived in favor of the annotated November 14 route below. Base map: MapGenie; game: Team Cherry. The original 2346 × 1582 PNG bytes are preserved under this descriptive filename.

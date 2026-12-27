@@ -1,6 +1,6 @@
 # Pharloom Runbook — current handoff
 
-Updated December 26, 2026. The local app is implemented. Joseph finished **Run #4 at 3:27:17** and has completed **Twisted Child on Run #3**. This file holds current route decisions, research alternatives, and open scout questions; [README.md](./README.md) covers use and maintenance. The [source archive](./docs/history.md) preserves older notes without serving as a second live handoff.
+Updated December 27, 2026. The local app is implemented. Joseph finished **Run #4 at 3:27:17** and has completed **Twisted Child on Run #3**. This file holds current route decisions, research alternatives, and open scout questions; [README.md](./README.md) covers use and maintenance. The [source archive](./docs/history.md) preserves older notes without serving as a second live handoff.
 
 ## Working contract
 
@@ -421,7 +421,7 @@ Joseph chose to use his [unmarked Shellwood/Bellhart screenshot](./assets/maps/S
 
 Keep the normal **Sister Splinter fight** before Cling Grip. The current written directions are the chosen condensed route; retain them. Explain that the screenshot has no route line or checkpoint numbers drawn on it. The original Steam section map remains missing, with this supplied screenshot recorded as its replacement.
 
-The [annotation experiment](./assets/maps/Shellwood%20and%20Widow%20route%20draft.png), its [prompts](./docs/shellwood-map-prompts.md), and the original Cling Grip skip screenshot are archived and excluded from the timed guide/gallery. Do not retry the overlay unless Joseph asks.
+Joseph retired the AI-drawn route overlay and its prompts on December 27. The original Cling Grip room-exit screenshot is an archived skip reference.
 
 ### Last Judge map · supplied screenshot selected November 11
 

@@ -14,7 +14,7 @@ export function renderMaps() {
     preview.width = image.width;
     preview.height = image.height;
     const caption = node("span");
-    caption.append(node("small", "", image.custom ? image.draft ? "CUSTOM ROUTE DRAFT" : "SUPPLIED SCREENSHOT" : image.kind === "map" ? "GUIDE REFERENCE MAP" : "GUIDE SCREENSHOT"));
+    caption.append(node("small", "", image.custom ? "SUPPLIED SCREENSHOT" : image.kind === "map" ? "GUIDE REFERENCE MAP" : "GUIDE SCREENSHOT"));
     const title = node("strong", "", image.title);
     const arrow = node("b", "", "↗");
     arrow.setAttribute("aria-hidden", "true");
