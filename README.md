@@ -19,6 +19,8 @@ Keep my existing run records intact.
 
 For help while playing, tell the agent your current room, last checkpoint, or most recent ability. Ask it to use [data/route.json](./data/route.json) to find the next directions, required purchases, and the matching map or pin. For Twisted Child, ask it to use the `cursedGuide` checklist.
 
+Ask your agent about the reasoning behind a step, for example, “Why do we return to Greymoor after Widow?” [Why this route](./HANDOFF.md#why-this-route)
+
 ## Start from a terminal
 
 With Git and Node.js 20 or newer installed, run the following. If you already have the repo, run `npm start` from its root.
@@ -49,6 +51,6 @@ Splits, pickups, and notes persist in `.runbook/runs.json` once you first save. 
 - [Current handoff](./HANDOFF.md) records the selected route, research alternatives, and [map screenshots to review](./HANDOFF.md#map-screenshots-to-review).
 - [Route data](./data/route.json) drives the walkthrough, map selection, pickup and split prompts, and Cursed checklist. Keep existing IDs when changing labels or directions.
 - [Map credits and screenshot instructions](./docs/map-credits.md) cover the bundled originals and replacement screenshots. Restart the server after adding a catalog entry.
-- [Code map](./docs/architecture.md) shows where the local server and native browser modules live. [Historical notes](./docs/history.md) and the [recovered chat index](./docs/chat-recovery.md) preserve earlier work.
+- [Code map](./docs/architecture.md) shows where the local server and native browser modules live. [Historical notes](./docs/history.md) preserve earlier route decisions and run results.
 
 Run `npm run check` before handing off changes. It validates the route, saves, assets, and maintained documentation links, then serves the browser modules and Cursed page on an isolated local server. For manual verification that writes data, set `RUNBOOK_DATA_DIR` to a separate directory before launching the app.

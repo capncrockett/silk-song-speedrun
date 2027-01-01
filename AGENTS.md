@@ -6,6 +6,7 @@
 - Verify the guide loads at that URL. Open it if you have a browser on the same machine, then share the actual URL and the `/cursed` link. If your session can't keep the server running or hosts it on another computer, point the player to the [local terminal steps](./README.md#start-from-a-terminal).
 - Run #2 is the bundled reference snapshot on a fresh checkout. Point players to **Run log → New run** for an empty record. Leave saved splits and checks intact during setup.
 - For help during play, use the relevant entry in [data/route.json](./data/route.json) for the selected directions, checklist, and pins. Match its map IDs in [assets/maps/catalog.json](./assets/maps/catalog.json). Use `cursedGuide` for Twisted Child.
+- For questions about why the route makes a choice, start with [Why this route](./HANDOFF.md#why-this-route) and follow the linked decision notes. Identify when a reason comes from a player report or scout result.
 
 ## Maintain the repository
 
