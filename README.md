@@ -9,12 +9,16 @@ The maintainer finished Run #4 in **3:27:17** and completed Twisted Child on Run
 Paste this into a coding agent with terminal access on the computer where you want to use the guide.
 
 ```text
-Open Pharloom Runbook if it's already checked out, or clone
-https://github.com/capncrockett/silk-song-speedrun.git.
-Read README.md and AGENTS.md, then get the guide running locally. Check for
-Node.js 20 or newer, start the server with npm start, and verify that the
-guide loads. Tell me the local address and how to start a fresh run.
-Keep my existing run records intact.
+Use my GitHub fork of https://github.com/capncrockett/silk-song-speedrun.
+If I haven't forked it yet, help me do that. Open my existing checkout or
+clone my fork, and make sure origin points to my fork so I can push changes.
+
+Read README.md and AGENTS.md. Check for Node.js 20 or newer, run npm start,
+verify the guide loads, and share the local walkthrough and /cursed URLs.
+
+If I only have the bundled Run #2 reference, create and select a blank run
+via Run log → New run → Create run. If you can't use my local browser, give
+me those steps. If I already have my own run, keep it and all saved records.
 ```
 
 For help while playing, tell the agent your current room, last checkpoint, or most recent ability. Ask it to use [data/route.json](./data/route.json) to find the next directions, required purchases, and the matching map or pin. For Twisted Child, ask it to use the `cursedGuide` checklist.
@@ -23,13 +27,15 @@ Ask your agent about the reasoning behind a step, for example, “Why do we retu
 
 ## Start from a terminal
 
-With Git and Node.js 20 or newer installed, run the following. If you already have the repo, run `npm start` from its root.
+[Fork Pharloom Runbook on GitHub](https://github.com/capncrockett/silk-song-speedrun/fork) so you can commit and push your own changes. With Git and Node.js 20 or newer installed, replace `YOUR-GITHUB-USERNAME` with your account name and run the following.
 
 ```sh
-git clone https://github.com/capncrockett/silk-song-speedrun.git
+git clone https://github.com/YOUR-GITHUB-USERNAME/silk-song-speedrun.git
 cd silk-song-speedrun
 npm start
 ```
+
+If you already have a checkout, reuse it to keep its local saves. Check `git remote -v`. If `origin` points to the upstream repository, run `git remote set-url origin https://github.com/YOUR-GITHUB-USERNAME/silk-song-speedrun.git` to point it at your fork. Run `npm start` from the checkout root.
 
 Open [the walkthrough](http://127.0.0.1:4173/) or [the Cursed ending checklist](http://127.0.0.1:4173/cursed). Keep the terminal open while playing and press Ctrl+C there to stop the server. All guide assets ship with the repo. There's no dependency installation or build step.
 
@@ -37,13 +43,13 @@ If port 4173 is busy, try `RUNBOOK_PORT=4174 npm start` on macOS or Linux. In Po
 
 ## Use the runbook
 
-- **Walkthrough.** The guide opens at Silkspear and remembers your reading position in the browser. Use the step numbers in **Sections** to jump ahead, or **Previous** and **Next** to follow the route. Enlarge a map to see it at actual size. Follow the written directions for the selected route and use the pins for exact locations. Original maps can also show skipped branches.
-- **Start your own run.** Open **Run log → New run**, name it, and choose **Create run**. A fresh checkout opens with a reference snapshot of Run #2, which has 26 historical splits through Lace 2 at 4:57. Your new run starts with blank splits and pickup checks.
+- **Start your own run.** Before recording any splits or checking pickups, open **Run log → New run**, name your run, and choose **Create run**. The app selects your new run with blank splits and pickup checks. The bundled Run #2 is a reference with 26 historical splits through Lace 2 at 4:57.
+- **Walkthrough.** Step 1 begins in Moss Grotto and guides you through the Marrow toward Silkspear, the first timed split. The browser remembers your reading position for later visits. Use the step numbers in **Sections** to jump ahead, or **Previous** and **Next** to follow the route. Enlarge a map to see it at actual size. Follow the written directions for the selected route and use the pins for exact locations. Original maps can also show skipped branches.
 - **Pickups and supplies.** Check items beside steps or in the **Pickups** drawer. Both update the same run. The **Purchase checklist** tracks required rosaries, with optional costs shown separately.
 - **Timing.** Enter the cumulative time from the game menu at each split cue, using hours and minutes (`4:57`) or hours, minutes, and seconds (`4:57:32`). The runbook tracks manual splits. Save Grand Mother Silk to finish. The target is strictly below five hours.
 - **Twisted Child.** Open **Cursed ending** and choose the runbook entry that corresponds to your Act 2 game file. Use **Run log → New run** to create an entry if needed. Check your actual in-game inventory before starting. The checklist and attempt notes save with that entry.
 
-Splits, pickups, and notes persist in `.runbook/runs.json` once you first save. Git ignores that folder. The runbook tracks your progress independently of the game's save files. Use **Run log → Export run data** for a backup, or copy `.runbook/` when moving to another checkout.
+Splits, pickups, and notes persist in `.runbook/runs.json` once you first save. Git ignores that folder, so pushes to your fork include your tracked changes while your active run data stays local. The runbook tracks your progress independently of the game's save files. Use **Run log → Export run data** for a backup, or copy `.runbook/` when moving to another checkout. To version your results in Git, review the exported JSON and commit it to your fork. The export includes all saved runs and notes.
 
 ## Maintain the guide
 
