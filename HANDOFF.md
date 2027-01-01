@@ -389,7 +389,7 @@ Earlier recovery options included Pebb's 60-rosary Craftmetal, the Cauldron Craf
 
 ### Route notes and timing context
 
-**Pickup and aid decisions.** skip the explicitly rejected flying-bomber Craftmetal room. The current route collects Marrow Craftmetal for Magma Bell and Blasted Steps Craftmetal for Cogfly; the old Pebb backup proposal is superseded. Moorwing aid is optional: the early timed account confirms exhausted Greymoor dialogue but describes an empty aid spot after returning from a death. Do not mandate help or a deliberate death; the later roof/Forum objective remains selected. Mort's paid Memory Locket/farming suggestion was rejected; retain the on-path free lockets.
+**Pickup and aid decisions.** Skip the explicitly rejected flying-bomber Craftmetal room. The current route collects Marrow Craftmetal for Magma Bell and Blasted Steps Craftmetal for Cogfly; the old Pebb backup proposal is superseded. Moorwing aid is optional: the early timed account confirms exhausted Greymoor dialogue but describes an empty aid spot after returning from a death. Do not mandate help or a deliberate death; the later roof/Forum objective remains selected. Mort's paid Memory Locket/farming suggestion was rejected; retain the on-path free lockets.
 
 **Navigation details.** Far Fields currents/mask puzzle; Shellwood's Z approach, recommended 40-rosary bench, right shortcut and lower/upper right exits; separate Atla mask/spool branches; Deep Docks spool lever return; Songclave's rotating-wheel exit; lower Core shortcuts; Vaults hidden shard/Oil route and permanent-spawn arena skip; Whiteward fireplace/Injector route; Cauldron's higher-left Clawline exit; box/wind route to the roof; Forum reload fallback; Terminus runback. These are guide/planned directions unless a player result was explicitly reported. Keep Joseph's unmarked Shellwood screenshot and normal Sister Splinter fight.
 
@@ -526,15 +526,6 @@ Audited all 31 walkthrough steps and every map-key exclusion against the source 
 Keep checkpoint and existing pickup IDs stable. New Pendant/string/Commandment checks start unrecorded on every run. Do not infer that historical runs acquired them. Never turn a guide option into a firm exclusion solely because it is absent from the ending loadout; record its travel, supply or survival role and the evidence for the choice here.
 
 [Source guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3577460696) · [Pendant effect](https://hollowknight.wiki/w/Shard_Pendant) · [Commandment sale](https://hollowknight.wiki/w/Choral_Commandment) · [Public map data](https://mapgenie.io/api/v1/maps/812/data)
-
-## Later reminder · map screenshots
-
-Joseph asked to return to these after focusing on the run:
-
-- Deep Docks return is covered by the November 14 supplied map; the earlier screenshot reminder is resolved.
-- Songclave to Dancers, lower Core, Whispering Vaults arena and back to Songclave is covered by the November 19 loop screenshot.
-
-Bring this up when map work resumes; no scheduled notification was requested.
 
 ## Scout questions and settled decisions
 
